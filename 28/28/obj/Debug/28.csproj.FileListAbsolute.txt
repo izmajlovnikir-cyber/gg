@@ -1,0 +1,20 @@
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\bin\Debug\28.exe.config
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\bin\Debug\28.exe
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\bin\Debug\28.pdb
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\28.csproj.AssemblyReference.cache
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\_28.Form1.resources
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\_28.Properties.Resources.resources
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\28.csproj.GenerateResource.cache
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\28.csproj.CoreCompileInputs.cache
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\28.exe
+C:\Users\KaradzhevKhKh24\Desktop\C# ооп\28\28\obj\Debug\28.pdb
+C:\Users\studtest\Desktop\28\28\bin\Debug\28.exe.config
+C:\Users\studtest\Desktop\28\28\bin\Debug\28.exe
+C:\Users\studtest\Desktop\28\28\bin\Debug\28.pdb
+C:\Users\studtest\Desktop\28\28\obj\Debug\28.csproj.AssemblyReference.cache
+C:\Users\studtest\Desktop\28\28\obj\Debug\_28.Form1.resources
+C:\Users\studtest\Desktop\28\28\obj\Debug\_28.Properties.Resources.resources
+C:\Users\studtest\Desktop\28\28\obj\Debug\28.csproj.GenerateResource.cache
+C:\Users\studtest\Desktop\28\28\obj\Debug\28.csproj.CoreCompileInputs.cache
+C:\Users\studtest\Desktop\28\28\obj\Debug\28.exe
+C:\Users\studtest\Desktop\28\28\obj\Debug\28.pdb
